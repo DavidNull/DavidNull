@@ -4,7 +4,7 @@
 
 ```bash
 # 👤 Name: David
-# 🎂 Age: 20
+
 
 # 💻 Currently into:
 INTO=(
