@@ -8,9 +8,9 @@
 
 # 💻 Currently into:
 INTO=(
-  "DevOps & Platform Engineering ⚙️",
+  "Platform Engineering ⚙️",
   "Artificial Intelligence & Applied AI 🤖",
-  "AWS Cloud Partitioner ☁️"
+  "AWS Well-Architected Framework ☁️"
 )
 
 for interest in "${INTO[@]}"; do
