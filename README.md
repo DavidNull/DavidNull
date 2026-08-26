@@ -29,10 +29,6 @@ figlet "⬇️ MY PROJECTS ⬇️" | lolcat
 
 
 
-<p align="center">
-  <code>website:</code> <a href="https://davidnull.vercel.app/" target="_blank"><b>davidnull.vercel.app</b></a>
-</p>
-
 
 
 
@@ -42,6 +38,8 @@ figlet "⬇️ MY PROJECTS ⬇️" | lolcat
 
 <p align="center">
   💼 <a href="https://www.linkedin.com/in/david-cela-pedraza/" target="_blank">LinkedIn</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <code>website:</code> <a href="https://davidnull.vercel.app/" target="_blank"><b>davidnull.vercel.app</b></a>
 </p>
 
 <br>
