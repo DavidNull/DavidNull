@@ -1,8 +1,8 @@
-<h1 align="center">🐇 Welcome to my profile 🗯️​</h1>
+<img src="https://raw.githubusercontent.com/DavidNull/DavidNull/main/mii.gif" align="left" width="150" alt="mii" />
 
-<p align="center">
-  <code>website:</code> <a href="https://davidnull.vercel.app/" target="_blank"><b>davidnull.vercel.app</b></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=transparent&text=Welcome%20to%20my%20profile&fontSize=40&fontColor=ffffff&height=150&fontAlign=50&fontAlignY=45" alt="title" />
+
+<br clear="left">
 
 ```bash
 # 👤 Name: David
