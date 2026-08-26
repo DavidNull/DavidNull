@@ -1,8 +1,8 @@
-<img src="https://raw.githubusercontent.com/DavidNull/DavidNull/main/mii.gif" align="left" width="150" alt="mii" />
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&text=Welcome%20to%20my%20profile&fontSize=40&fontColor=ffffff&height=150&fontAlign=50&fontAlignY=45" alt="title" />
-
-<br clear="left">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DavidNull/DavidNull/main/mii.gif" width="19%" align="left" alt="mii" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&text=Welcome%20to%20my%20profile&fontSize=40&fontColor=ffffff&height=150&fontAlign=50&fontAlignY=45" width="79.5%" align="right" alt="title" />
+</p>
+<br clear="all" />
 
 ```bash
 # 👤 Name: David
