@@ -7,22 +7,16 @@
 
 
 # 💻 Currently into:
-INTO=(
-  "Platform Engineering ⚙️",
-  "Artificial Intelligence & Applied AI 🤖",
-  "AWS Well-Architected Framework ☁️"
+DOING=(
+  "Platform Engineering ⚙️"
+  "Working in CONVOTIS Iberia ☁️"
+  "Personal Projects 📁"
 )
 
-for interest in "${INTO[@]}"; do
+for interest in "${DOING[@]}"; do
   echo "  - $interest"
 done
 
-
-cat << EOF
-👀 Working on:
-  - Working at Convotis Iberia ✨
-  - Personal Projects 💡
-EOF
 
 figlet "⬇️ MY PROJECTS ⬇️" | lolcat
 ```
