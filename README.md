@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/DavidNull/DavidNull/main/mii.gif" width="18%" alt="mii" /><img src="https://capsule-render.vercel.app/api?type=transparent&text=💬Welcome%20to%20my%20profile🐇&fontSize=40&fontColor=ffffff&height=150&fontAlign=50&fontAlignY=45" width="80%" alt="title" />
+  <img src="https://raw.githubusercontent.com/DavidNull/DavidNull/main/mii.gif" width="18%" alt="mii" /><img src="https://capsule-render.vercel.app/api?type=transparent&text=💬Hi%20there!🐇&fontSize=40&fontColor=ffffff&height=150&fontAlign=50&fontAlignY=45" width="80%" alt="title" />
 </div>
 
 ```bash
