@@ -10,7 +10,8 @@
 DOING=(
   "Platform Engineering ⚙️"
   "Working in CONVOTIS Iberia ☁️"
-  "Personal Projects 📁"
+  "planespormalaga.com 🌐",
+  "NullNode 🤖"
 )
 
 for interest in "${DOING[@]}"; do
